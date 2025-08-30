@@ -60,44 +60,44 @@ setup(
     include_package_data=True,
     # consider
     install_requires=[
-        "click<=8.1.3",
-        "py4j<=0.10.9.7",
-        "loguru<=0.6.0",
+        "click",
+        "py4j",
+        "loguru",
         "pandas",
-        "redis==4.4.4",
-        "requests<=2.28.1",
-        "tqdm<=4.64.1",
-        "pyapacheatlas<=0.14.0",
-        "pyhocon<=0.3.59",
-        "pandavro<=1.7.1",
-        "pyyaml<=6.0",
-        "Jinja2<=3.1.2",
-        "pyarrow<=9.0.0",
-        "pyspark>=3.1.2",  # TODO upgrade the version once pyspark publishes new release to resolve `AttributeError: module 'numpy' has no attribute 'bool'`
-        "python-snappy<=0.6.1",
-        "deltalake>=0.6.2",
-        "graphlib_backport<=1.0.3",
-        "protobuf<=3.19.4,>=3.0.0",
-        "confluent-kafka<=1.9.2",
-        "databricks-cli<=0.17.3",
-        "avro<=1.11.1",
-        "azure-storage-file-datalake<=12.5.0",
+        "redis",
+        "requests",
+        "tqdm",
+        "pyapacheatlas",
+        "pyhocon",
+        "pandavro",
+        "pyyaml",
+        "Jinja2",
+        "pyarrow",
+        "pyspark",  # TODO upgrade the version once pyspark publishes new release to resolve `AttributeError: module 'numpy' has no attribute 'bool'`
+        "python-snappy",
+        "deltalake",
+        "graphlib_backport",
+        "protobuf",
+        "confluent-kafka",
+        "databricks-cli",
+        "avro",
+        "azure-storage-file-datalake",
         "azure-synapse-spark",
         # Synapse's aiohttp package is old and does not work with Feathr. We pin to a newer version here.
-        "aiohttp==3.8.3",
+        "aiohttp",
         # fixing Azure Machine Learning authentication issue per https://stackoverflow.com/a/72262694/3193073
-        "azure-identity>=1.8.0",
-        "azure-keyvault-secrets<=4.6.0",
+        "azure-identity",
+        "azure-keyvault-secrets",
         # In 1.23.0, azure-core is using ParamSpec which might cause issues in some of the databricks runtime.
         # see this for more details:
         # https://github.com/Azure/azure-sdk-for-python/pull/22891
         # using a version lower than that to workaround this issue.
-        "azure-core<=1.22.1",
+        "azure-core",
         # azure-core 1.22.1 is dependent on msrest==0.6.21, if an environment(AML) has a different version of azure-core (say 1.24.0),
         # it brings a different version of msrest(0.7.0) which is incompatible with azure-core==1.22.1. Hence we need to pin it.
         # See this for more details: https://github.com/Azure/azure-sdk-for-python/issues/24765
-        "msrest<=0.6.21",
-        "typing_extensions>=4.2.0",
+        "msrest",
+        "typing_extensions",
         "ipython",  # for chat in notebook
         "revChatGPT",
     ],
